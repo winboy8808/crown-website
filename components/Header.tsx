@@ -50,30 +50,17 @@ export default function Header() {
       <div className="container-xl" style={{ display: "flex", alignItems: "center", height: 72, justifyContent: "space-between" }}>
         {/* Logo */}
         <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 10 }}>
-          <div style={{
-            width: 42, height: 42,
-            background: "linear-gradient(135deg, #1a2b5e, #2a3f8f)",
-            borderRadius: 10,
-            display: "flex", alignItems: "center", justifyContent: "center",
-            flexShrink: 0,
-          }}>
-            <span style={{ color: "white", fontWeight: 800, fontSize: 18, letterSpacing: 1 }}>C</span>
-          </div>
-          <div>
-            <div style={{
-              fontWeight: 800,
-              fontSize: 18,
-              color: scrolled ? "#1a2b5e" : "white",
-              lineHeight: 1,
-              letterSpacing: "0.03em",
-            }}>CROWN 皇冠</div>
-            <div style={{
-              fontSize: 10,
-              color: scrolled ? "#64748b" : "rgba(255,255,255,0.7)",
-              letterSpacing: "0.08em",
-              marginTop: 2,
-            }}>SMARTDOOR & CLEANROOM</div>
-          </div>
+          <img
+            src="/logo.png"
+            alt="CROWN 皇冠"
+            style={{
+              height: 42,
+              width: "auto",
+              display: "block",
+              filter: scrolled ? "none" : "brightness(0) invert(1)",
+              transition: "filter 0.3s ease",
+            }}
+          />
         </Link>
 
         {/* Desktop Nav */}

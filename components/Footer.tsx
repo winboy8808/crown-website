@@ -22,18 +22,16 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 20 }}>
-              <div style={{
-                width: 40, height: 40,
-                background: "linear-gradient(135deg, #2a3f8f, #3b82f6)",
-                borderRadius: 10,
-                display: "flex", alignItems: "center", justifyContent: "center",
-              }}>
-                <span style={{ color: "white", fontWeight: 800, fontSize: 18 }}>C</span>
-              </div>
-              <div>
-                <div style={{ fontWeight: 800, fontSize: 17, letterSpacing: "0.03em" }}>CROWN 皇冠</div>
-                <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)", letterSpacing: "0.08em" }}>SMARTDOOR & CLEANROOM</div>
-              </div>
+              <img
+                src="/logo.png"
+                alt="CROWN 皇冠"
+                style={{
+                  height: 40,
+                  width: "auto",
+                  display: "block",
+                  filter: "brightness(0) invert(1)",
+                }}
+              />
             </div>
             <p style={{ fontSize: 14, color: "rgba(255,255,255,0.6)", lineHeight: 1.8, marginBottom: 24 }}>
               专业提供自动门、洁净室、智能门控系统及玻璃工程解决方案，服务东南亚地区，品质卓越，信赖之选。
